@@ -15,7 +15,7 @@ function Navbar() {
   const [isNavOpen, setIsNavOpen] = useState(false);
 
   return (
-    <div className="w-full fixed top-0 left-0">
+    <div className="w-full fixed top-0 left-0 z-10">
       <div className="md:flex items-center justify-between py-4 md:px-10 px-7">
         <div className="font-bold text-white text-2xl cursor-pointer flex items-center">
           <a href="/" className="text-zinc-200">
@@ -33,7 +33,7 @@ function Navbar() {
             </div>
             <div className={isNavOpen ? "showMenuNav" : "hideMenuNav"}>
               <div
-                className="absolute top-0 right-0 px-8 py-8"
+                className="absolute top-0 right-0 px-8 py-8 "
                 onClick={() => setIsNavOpen(false)}
               >
                 <svg
@@ -98,6 +98,7 @@ function Navbar() {
       <style>{`
       .hideMenuNav {
         display: none;
+        
       }
       .showMenuNav {
         display: block;
