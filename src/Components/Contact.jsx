@@ -14,9 +14,9 @@ function Contact() {
         <span className="text-lime-500">T</span>ouch
       </h1>
       <div className="text-center tracking-tighter text-zinc-300">
-        <p className="my-4">
+        {/* <p className="my-4">
           102, Emerald Hostel , NIT Tiruchirappalli, 620015
-        </p>
+        </p> */}
         <p className="my-4">+91-7694088687</p>
         <p className="gap-">
           Email:-
